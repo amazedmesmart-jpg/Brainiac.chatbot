@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+tensorflow
+tensorboard
+matplotlib
+scikit-learn
+ipykernel
+python-dotenv
+langchain-groq
+langchain_community
